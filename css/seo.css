@@ -4,7 +4,8 @@
 
 .body a,
 .inquiry-note a,
-.lede a {
+.lede a,
+.dots a {
   border-bottom: 1px solid var(--ink);
 }
 
