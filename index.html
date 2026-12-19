@@ -10,6 +10,7 @@
     />
     <link rel="canonical" href="https://keptyjapan.com/" />
     <link rel="alternate" hreflang="en" href="https://keptyjapan.com/" />
+    <link rel="alternate" hreflang="ja" href="https://keptyjapan.com/ja.html" />
     <link rel="alternate" hreflang="x-default" href="https://keptyjapan.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
@@ -23,7 +24,14 @@
       content="A Japan-side partner for companies outside Japan. Sales, marketing, customer support, and analysis, reported in English. Kepty Co., Ltd."
     />
     <meta property="og:url" content="https://keptyjapan.com/" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://keptyjapan.com/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Japan market entry, run as one operation | Kepty Co., Ltd." />
+    <meta name="twitter:description" content="A Japan-side partner for companies outside Japan. Sales, marketing, customer support, and analysis, reported in English." />
+    <meta name="twitter:image" content="https://keptyjapan.com/assets/og.png" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="text/plain" title="LLM facts" href="llms.txt" />
     <script type="application/ld+json">
@@ -47,13 +55,7 @@
             },
             "inLanguage": "en",
             "areaServed": { "@type": "Country", "name": "Japan" },
-            "founder": {
-              "@type": "Person",
-              "name": "Tomohiro Kajiyama",
-              "alternateName": "梶山 知裕",
-              "jobTitle": "Founder & CEO",
-              "worksFor": { "@id": "https://keptyjapan.com/#org" }
-            },
+            "founder": { "@id": "https://keptyjapan.com/#founder" },
             "description": "Japan market-entry partner for companies based outside Japan. Sales, marketing, customer support, and analysis, run as one operation and reported in English.",
             "knowsAbout": [
               "Japan market entry",
@@ -70,6 +72,16 @@
             }
           },
           {
+            "@type": "Person",
+            "@id": "https://keptyjapan.com/#founder",
+            "name": "Tomohiro Kajiyama",
+            "alternateName": "梶山 知裕",
+            "jobTitle": "Founder & CEO",
+            "worksFor": { "@id": "https://keptyjapan.com/#org" },
+            "url": "https://keptyjapan.com/#founder",
+            "description": "Founder and CEO of Kepty Co., Ltd. Previously worked in business strategy and planning at Recruit Holdings on Study Sapuri, Indeed in Japan, and Quipper."
+          },
+          {
             "@type": "WebSite",
             "@id": "https://keptyjapan.com/#website",
             "url": "https://keptyjapan.com/",
@@ -83,8 +95,28 @@
             "url": "https://keptyjapan.com/",
             "name": "Japan market entry, run as one operation",
             "inLanguage": "en",
+            "dateModified": "2026-12-19",
+            "primaryImageOfPage": { "@type": "ImageObject", "url": "https://keptyjapan.com/assets/og.png" },
             "isPartOf": { "@id": "https://keptyjapan.com/#website" },
-            "about": { "@id": "https://keptyjapan.com/#org" }
+            "about": { "@id": "https://keptyjapan.com/#org" },
+            "significantLink": [
+              "https://keptyjapan.com/guides/",
+              "https://keptyjapan.com/how-to-enter-the-japan-market/",
+              "https://keptyjapan.com/japan-market-entry/",
+              "https://keptyjapan.com/sales-in-japan/",
+              "https://keptyjapan.com/japan-marketing/",
+              "https://keptyjapan.com/ja.html"
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://keptyjapan.com/#service",
+            "name": "Japan market entry",
+            "serviceType": "Japan market-entry operation",
+            "provider": { "@id": "https://keptyjapan.com/#org" },
+            "areaServed": { "@type": "Country", "name": "Japan" },
+            "audience": { "@type": "BusinessAudience", "name": "Companies based outside Japan" },
+            "description": "Sales, marketing, customer support, and analysis, run as one operation in Japan and reported in English. Kepty does not incorporate a Japanese company and does not provide legal, tax, or regulatory filing services."
           },
           {
             "@type": "FAQPage",
@@ -128,6 +160,22 @@
                   "@type": "Answer",
                   "text": "Email contact@kepty.co or use the inquiry form on this page. We reply once we have reviewed it."
                 }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Kepty set up a Japanese company?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Kepty runs the commercial operation: sales, marketing, customer support, and analysis. Incorporation, tax, and regulatory filings are for a licensed professional."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is Kepty based?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ginza, Chuo-ku, Tokyo. The work in the market is in Japanese. Reporting to headquarters is in English."
+                }
               }
             ]
           }
@@ -141,6 +189,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css?v=24" />
+    <link rel="stylesheet" href="css/seo.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -157,8 +206,13 @@
         <a href="#founder"><span>04</span> <b>Founder</b></a>
         <a href="#company"><span>05</span> <b>Company</b></a>
         <a href="#questions"><span>06</span> <b>Questions</b></a>
-        <a href="#inquiry"><span>07</span> <b>Inquiry</b></a>
+        <a href="#read"><span>07</span> <b>Read</b></a>
+        <a href="#inquiry"><span>08</span> <b>Inquiry</b></a>
       </nav>
+      <p class="lang">
+        <a class="lang-btn is-active" href="/" hreflang="en">EN</a>
+        <a class="lang-btn" href="/ja.html" hreflang="ja" lang="ja">JA</a>
+      </p>
     </aside>
 
     <header class="mobile-bar">
@@ -173,7 +227,9 @@
       <a href="#founder"><span>04</span> <b>Founder</b></a>
       <a href="#company"><span>05</span> <b>Company</b></a>
       <a href="#questions"><span>06</span> <b>Questions</b></a>
-      <a href="#inquiry"><span>07</span> <b>Inquiry</b></a>
+      <a href="#read"><span>07</span> <b>Read</b></a>
+        <a href="#inquiry"><span>08</span> <b>Inquiry</b></a>
+      <a href="/ja.html" hreflang="ja" lang="ja"><span></span> <b>日本語</b></a>
     </div>
 
     <main id="main">
@@ -387,12 +443,46 @@
             <dt>How can an overseas company contact Kepty?</dt>
             <dd>Email contact@kepty.co or use the inquiry form on this page. We reply once we have reviewed it.</dd>
           </div>
+          <div>
+            <dt>Does Kepty set up a Japanese company?</dt>
+            <dd>No. Kepty runs the commercial operation: sales, marketing, customer support, and analysis. Incorporation, tax, and regulatory filings are for a licensed professional.</dd>
+          </div>
+          <div>
+            <dt>Where is Kepty based?</dt>
+            <dd>Ginza, Chuo-ku, Tokyo. The work in the market is in Japanese. Reporting to headquarters is in English.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="chapter" id="read">
+        <header class="ch-head">
+          <span>07</span>
+          <h2>Read</h2>
+        </header>
+        <p class="body">Notes for companies outside Japan. No client list, and no promise of a result.</p>
+        <dl class="sheet">
+          <div>
+            <dt>Enter</dt>
+            <dd><a href="/how-to-enter-the-japan-market/">How to enter the Japan market</a><br />The buyer, the Japanese explanation, and the first quarter of commercial work.</dd>
+          </div>
+          <div>
+            <dt>Partner</dt>
+            <dd><a href="/japan-market-entry/">What a partner is responsible for</a><br />The commercial operation, and the line a licensed professional takes.</dd>
+          </div>
+          <div>
+            <dt>Sales</dt>
+            <dd><a href="/sales-in-japan/">Sales in Japan</a><br />From the first call to the order, reported in English.</dd>
+          </div>
+          <div>
+            <dt>Marketing</dt>
+            <dd><a href="/japan-marketing/">Marketing in Japan</a><br />The page, the channels, and the exhibition, run by the team that sells.</dd>
+          </div>
         </dl>
       </section>
 
       <section class="chapter chapter-end" id="inquiry">
         <header class="ch-head">
-          <span>07</span>
+          <span>08</span>
           <h2>Inquiry</h2>
         </header>
         <p class="inquiry-note">

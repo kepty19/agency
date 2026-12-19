@@ -1,0 +1,13 @@
+.index a[aria-current="page"] {
+  color: var(--ink);
+}
+
+.body a,
+.inquiry-note a,
+.lede a {
+  border-bottom: 1px solid var(--ink);
+}
+
+.sheet dd a + br {
+  line-height: 1.7;
+}
